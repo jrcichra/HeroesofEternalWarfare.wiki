@@ -1,5 +1,3 @@
 Welcome to the HeroesofEternalWarfare wiki!
 
-Voper was here.
-
-Bow before XANA!
+Here, we can document what we have, what we plan on doing, and how you can help!
