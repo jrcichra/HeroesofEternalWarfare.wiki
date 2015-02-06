@@ -1,1 +1,0 @@
-This is where we will describe the game models in the game, with pictures n' stuff
